@@ -1,0 +1,23 @@
+
+fullnameOverride: kube-prometheus-stack
+
+# Component switches are maintained
+# in their individual values files.
+
+defaultRules:
+  create: true
+
+prometheus:
+  enabled: true
+
+grafana:
+  enabled: true
+
+alertmanager:
+  enabled: false
+
+prometheus-node-exporter:
+  enabled: true
+
+kube-state-metrics:
+  enabled: true
