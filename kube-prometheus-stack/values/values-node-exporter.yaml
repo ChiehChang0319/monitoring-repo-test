@@ -2,6 +2,11 @@
 prometheus-node-exporter:
   enabled: true
 
+  # Only deploy Node Exporter on K3s Agent Nodes
+  nodeSelector:
+    kubernetes.io/os: linux
+    monitoring-node-exporter: "true"
+
   prometheus:
     monitor:
       enabled: true
