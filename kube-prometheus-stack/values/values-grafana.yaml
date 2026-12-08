@@ -12,10 +12,10 @@ grafana:
 
   defaultDashboardsEnabled: true
 
-  admin:
-    existingSecret: grafana-admin
-    userKey: admin-user
-    passwordKey: admin-password
+  #admin:
+  #  existingSecret: grafana-admin
+  #  userKey: admin-user
+  #  passwordKey: admin-password
 
   # Grafana UI manages:
   # - Grafana-managed Alert Rules
