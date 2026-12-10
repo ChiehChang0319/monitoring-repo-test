@@ -69,7 +69,7 @@ serviceMonitor:
       url: https://grafana.com
 
     - name: internal-fastapi
-      url: http://python-fastapi.apps.svc.cluster.local:8000/health
+      url: http://python-fastapi.apps.svc.cluster.local/health
 
     - name: google-dns
       url: 8.8.8.8:53
